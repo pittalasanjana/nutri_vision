@@ -1,0 +1,6 @@
+{
+  "name": "NutriVision & AI Health Coach",
+  "description": "AI-powered calorie and photo nutrition tracker, health coach, personalized diet and workout planner, and step counter.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
